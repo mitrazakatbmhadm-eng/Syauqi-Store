@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syauqi Store - Aneka Baju Muslim</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+  body{font-family:'Plus Jakarta Sans',sans-serif; background:#FFFBF5; color:#1C1917;}
+  .arab{font-family:'Amiri',serif;}
+  .card{ background:white; border:1px solid #FDE68A; box-shadow:0 10px 30px rgba(0,0,0,0.05);}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="max-w-7xl mx-auto flex justify-between items-center px-5 py-4 sticky top-0 bg-[#FFFBF5]/95 backdrop-blur z-50">
+  <div class="flex items-center gap-2">
+    <div class="w-10 h-10 bg-emerald-700 rounded-xl flex items-center justify-center text-white font-black text-xl shadow-lg shadow-emerald-200">S</div>
+    <div class="leading-none"><span class="font-extrabold text-xl tracking-tight">Syauqi <span class="text-emerald-700">Store</span></span><p class="text-[10px] font-bold tracking-widest text-stone-400">ANEKA BAJU MUSLIM</p></div>
+  </div>
+  <div class="hidden md:flex gap-8 font-semibold text-stone-600 text-sm">
+    <a href="#koleksi">Koleksi</a><a href="#keunggulan">Kenapa Kami</a><a href="#testimoni">Testimoni</a>
+  </div>
+  <a href="#order" class="bg-emerald-700 text-white px-5 py-2.5 rounded-full font-bold text-sm">Order via WA 🛍️</a>
+</nav>
+
+<!-- HERO -->
+<header class="max-w-7xl mx-auto px-5 pt-6 pb-14 grid lg:grid-cols-2 gap-10 items-center">
+  <div>
+    <span class="bg-emerald-50 border border-emerald-200 px-3 py-1.5 rounded-full text-xs font-bold text-emerald-700">✨ RAMADHAN SALE • DISKON S/D 50% • GRATIS ONGKIR</span>
+    <h1 class="text-[42px] leading-[1.05] md:text-6xl font-extrabold mt-5">Tampil Syar'i,<br><span class="text-emerald-700">Tetap Stylish</span><br>& Nyaman.</h1>
+    <p class="text-stone-500 text-lg mt-4">Syauqi Store - Pusatnya aneka baju muslim keluarga. Gamis, Koko, Hijab, Mukena, Baju Anak. Bahan adem, jahitan rapi, harga bersahabat.</p>
+    <div class="flex flex-wrap gap-3 mt-7">
+      <a href="#koleksi" class="bg-emerald-700 text-white px-7 py-3.5 rounded-full font-bold shadow-lg shadow-emerald-200">Lihat Koleksi →</a>
+      <a href="#order" class="bg-white border border-stone-200 px-7 py-3.5 rounded-full font-bold">💬 Tanya Admin</a>
+    </div>
+    <div class="flex gap-5 mt-8 text-sm font-semibold text-stone-500">
+      <span>⭐ 4.9/5 (2.1k)</span><span>👗 500+ Model</span><span>🚚 Kirim Seluruh Indonesia</span>
+    </div>
+  </div>
+
+  <!-- MOCKUP TOKO -->
+  <div class="relative">
+    <div class="absolute -inset-4 bg-emerald-500/20 blur-3xl rounded-full"></div>
+    <div class="relative bg-white rounded-[2rem] p-5 border shadow-2xl max-w-sm mx-auto w-full">
+      <div class="flex justify-between items-center">
+        <div class="flex items-center gap-3"><div class="w-11 h-11 bg-emerald-100 rounded-full flex items-center justify-center text-2xl">🧕</div><div><p class="font-bold text-sm">Syauqi Store</p><p class="text-xs text-green-600 font-bold">● Buka • 4.9 (2.1k ulasan)</p></div></div>
+        <span class="bg-red-100 text-red-600 px-2.5 py-1 rounded-full text-xs font-bold">BEST SELLER</span>
+      </div>
+      <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=800&q=80" class="w-full h-64 object-cover rounded-2xl mt-4" alt="Gamis">
+      <h3 class="font-bold mt-3">Gamis Syar'i Premium - Syauqi Series</h3>
+      <p class="text-xs text-stone-400">Bahan Rayon Twill • Adem • Busui Friendly • Ada Saku</p>
+      <div class="flex justify-between items-center mt-2"><p class="font-extrabold text-lg">Rp 135.000 <span class="text-sm line-through text-stone-400 font-normal">Rp 245.000</span></p><span class="text-xs bg-yellow-100 px-2 py-1 rounded-full font-bold">⭐ 4.9</span></div>
+      <div class="flex gap-2 mt-3"><span class="text-xs border rounded-full px-3 py-1">S</span><span class="text-xs border rounded-full px-3 py-1">M</span><span class="text-xs border bg-stone-900 text-white rounded-full px-3 py-1">L</span><span class="text-xs border rounded-full px-3 py-1">XL</span><span class="text-xs border rounded-full px-3 py-1">XXL</span></div>
+      <div class="grid grid-cols-2 gap-2 mt-4">
+        <button class="bg-green-500 text-white py-3 rounded-xl font-bold text-sm">💬 Order via WA</button>
+        <button class="bg-stone-900 text-white py-3 rounded-xl font-bold text-sm">🛒 + Keranjang</button>
+      </div>
+      <p class="text-center text-xs text-stone-400 mt-3">✅ Stok ready • Bisa COD • Bisa Retur 7 Hari</p>
+    </div>
+    <div class="absolute -left-2 md:-left-6 top-10 bg-white shadow-xl rounded-2xl p-3 flex gap-2 items-center text-xs font-bold"><span class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">✅</span><div>Order baru! Gamis Syar'i<div class="text-stone-400 font-normal">Aisyah - Depok • 2 menit lalu</div></div></div>
+    <div class="absolute -right-2 md:-right-2 bottom-10 bg-stone-900 text-white shadow-xl rounded-2xl px-4 py-3 text-xs font-bold">🧕 1.250+ Pelanggan Puas<div class="text-emerald-300 font-semibold">98% Kasih Bintang 5</div></div>
+  </div>
+</header>
+
+<!-- KATEGORI -->
+<section class="max-w-7xl mx-auto px-5">
+  <div class="grid grid-cols-4 md:grid-cols-6 gap-3 text-center text-xs font-bold">
+    <div class="bg-white border rounded-2xl p-4"><p class="text-2xl">🧕</p>Gamis</div>
+    <div class="bg-white border rounded-2xl p-4"><p class="text-2xl">👨‍🦱</p>Koko Pria</div>
+    <div class="bg-white border rounded-2xl p-4"><p class="text-2xl">🧣</p>Hijab</div>
+    <div class="bg-white border rounded-2xl p-4"><p class="text-2xl">🕌</p>Mukena</div>
+    <div class="bg-white border rounded-2xl p-4"><p class="text-2xl">👧</p>Anak</div>
+    <div class="bg-white border rounded-2xl p-4"><p class="text-2xl">👨‍👩‍👧</p>Couple</div>
+  </div>
+</section>
+
+<!-- KOLEKSI -->
+<section id="koleksi" class="max-w-7xl mx-auto px-5 py-10">
+  <div class="flex justify-between items-end"><div><h2 class="text-3xl font-extrabold">Koleksi Best Seller</h2><p class="text-stone-500 text-sm mt-1">Paling banyak dibeli minggu ini di Syauqi Store</p></div><a href="#order" class="hidden md:block text-emerald-700 font-bold text-sm">Lihat Semua →</a></div>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6">
+    <div class="bg-white rounded-3xl overflow-hidden border"><img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=600&q=80" class="w-full h-56 object-cover"><div class="p-4"><p class="font-bold text-sm">Gamis Syar'i Premium - Sage</p><p class="text-emerald-700 font-extrabold mt-1">Rp 135.000 <span class="text-xs line-through text-stone-400 font-normal">Rp 245k</span></p><p class="text-xs text-stone-400">Terjual 1.2k • ⭐ 4.9</p><button class="w-full bg-stone-900 text-white py-2.5 rounded-full text-xs font-bold mt-3">+ Beli Sekarang</button></div></div>
+    <div class="bg-white rounded-3xl overflow-hidden border"><img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=600&q=80" class="w-full h-56 object-cover"><div class="p-4"><p class="font-bold text-sm">Koko Kurta Pria - Putih</p><p class="text-emerald-700 font-extrabold mt-1">Rp 95.000</p><p class="text-xs text-stone-400">Terjual 890 • ⭐ 4.8</p><button class="w-full bg-stone-900 text-white py-2.5 rounded-full text-xs font-bold mt-3">+ Beli Sekarang</button></div></div>
+    <div class="bg-white rounded-3xl overflow-hidden border"><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=80" class="w-full h-56 object-cover"><div class="p-4"><p class="font-bold text-sm">Hijab Pashmina Ceruty - 12 Warna</p><p class="text-emerald-700 font-extrabold mt-1">Rp 35.000</p><p class="text-xs text-stone-400">Terjual 3.4k • ⭐ 5.0</p><button class="w-full bg-stone-900 text-white py-2.5 rounded-full text-xs font-bold mt-3">+ Beli Sekarang</button></div></div>
+    <div class="bg-white rounded-3xl overflow-hidden border"><img src="https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=600&q=80" class="w-full h-56 object-cover"><div class="p-4"><p class="font-bold text-sm">Mukena Travel 2in1 - Motif Bunga</p><p class="text-emerald-700 font-extrabold mt-1">Rp 115.000</p><p class="text-xs text-stone-400">Terjual 2.1k • ⭐ 4.9</p><button class="w-full bg-stone-900 text-white py-2.5 rounded-full text-xs font-bold mt-3">+ Beli Sekarang</button></div></div>
+  </div>
+  <!-- BARIS 2 -->
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
+    <div class="bg-white rounded-3xl overflow-hidden border"><img src="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?w=600&q=80" class="w-full h-56 object-cover"><div class="p-4"><p class="font-bold text-sm">Gamis Anak - Pink Ceria</p><p class="text-emerald-700 font-extrabold mt-1">Rp 75.000</p><p class="text-xs text-stone-400">Terjual 650 • ⭐ 4.9</p><button class="w-full bg-stone-900 text-white py-2.5 rounded-full text-xs font-bold mt-3">+ Beli Sekarang</button></div></div>
+    <div class="bg-white rounded-3xl overflow-hidden border"><img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&q=80" class="w-full h-56 object-cover"><div class="p-4"><p class="font-bold text-sm">Set Couple Ayah & Anak - Navy</p><p class="text-emerald-700 font-extrabold mt-1">Rp 189.000</p><p class="text-xs text-stone-400">Terjual 320 • ⭐ 4.8</p><button class="w-full bg-stone-900 text-white py-2.5 rounded-full text-xs font-bold mt-3">+ Beli Sekarang</button></div></div>
+    <div class="bg-white rounded-3xl overflow-hidden border"><img src="https://images.unsplash.com/photo-1537832816519-689ad163238b?w=600&q=80" class="w-full h-56 object-cover"><div class="p-4"><p class="font-bold text-sm">Bergo Instant Sport - Hitam</p><p class="text-emerald-700 font-extrabold mt-1">Rp 45.000</p><p class="text-xs text-stone-400">Terjual 1.8k • ⭐ 4.9</p><button class="w-full bg-stone-900 text-white py-2.5 rounded-full text-xs font-bold mt-3">+ Beli Sekarang</button></div></div>
+    <div class="bg-white rounded-3xl overflow-hidden border"><img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600&q=80" class="w-full h-56 object-cover"><div class="p-4"><p class="font-bold text-sm">Rok Plisket Premium - Coksu</p><p class="text-emerald-700 font-extrabold mt-1">Rp 65.000</p><p class="text-xs text-stone-400">Terjual 980 • ⭐ 4.9</p><button class="w-full bg-stone-900 text-white py-2.5 rounded-full text-xs font-bold mt-3">+ Beli Sekarang</button></div></div>
+  </div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section id="keunggulan" class="max-w-7xl mx-auto px-5 py-8">
+  <h2 class="text-3xl md:text-4xl font-extrabold text-center">Kenapa Belanja di Syauqi Store?</h2>
+  <div class="grid md:grid-cols-3 gap-5 mt-8">
+    <div class="card p-6 rounded-3xl"><p class="text-3xl">🧵</p><h3 class="font-bold text-lg mt-3">Bahan Adem & Jahitan Rapi</h3><p class="text-stone-500 text-sm mt-1">Pilih bahan yang nggak nerawang, nggak panas. Dijahit 2x biar awet bertahun-tahun.</p></div>
+    <div class="card p-6 rounded-3xl"><p class="text-3xl">📏</p><h3 class="font-bold text-lg mt-3">Size Chart Jujur</h3><p class="text-stone-500 text-sm mt-1">Ada panduan ukur lengkap S-XXL. Salah size? Bisa tukar gratis!</p></div>
+    <div class="card p-6 rounded-3xl"><p class="text-3xl">💸</p><h3 class="font-bold text-lg mt-3">Bisa COD & Retur 7 Hari</h3><p class="text-stone-500 text-sm mt-1">Bayar di tempat, nggak cocok bisa retur. Tanpa ribet, tanpa drama.</p></div>
+    <div class="card p-6 rounded-3xl"><p class="text-3xl">🚚</p><h3 class="font-bold text-lg mt-3">Pengiriman Cepat</h3><p class="text-stone-500 text-sm mt-1">Order sebelum jam 15.00, langsung kirim hari itu juga. JNE, J&T, SiCepat.</p></div>
+    <div class="card p-6 rounded-3xl"><p class="text-3xl">🎁</p><h3 class="font-bold text-lg mt-3">Bonus Setiap Order</h3><p class="text-stone-500 text-sm mt-1">Gratis hijab inner / bros cantik untuk pembelian minimal 2 pcs.</p></div>
+    <div class="card p-6 rounded-3xl"><p class="text-3xl">💬</p><h3 class="font-bold text-lg mt-3">Admin Fast Respon</h3><p class="text-stone-500 text-sm mt-1">Konsultasi size, warna, model? Chat admin, dibalas < 5 menit.</p></div>
+  </div>
+</section>
+
+<!-- PAKET -->
+<section class="max-w-7xl mx-auto px-5 py-10">
+  <h2 class="text-3xl font-extrabold text-center">Paket Hemat Keluarga</h2>
+  <div class="bg-emerald-900 text-white rounded-[2rem] p-6 md:p-8 grid md:grid-cols-3 gap-5 mt-8">
+    <div class="bg-white/10 p-6 rounded-3xl"><h3 class="font-bold">PAKET AKHWAT</h3><p class="text-3xl font-black mt-2">Rp 199rb <span class="text-sm font-normal text-emerald-200 line-through">Rp 320rb</span></p><p class="text-emerald-100 text-sm mt-3">• 1 Gamis Syar'i<br>• 1 Pashmina Ceruty<br>• 1 Bergo Instant<br>• Gratis Bros</p><button class="w-full bg-white text-emerald-900 py-3 rounded-full font-bold mt-5">Ambil Paket Ini</button></div>
+    <div class="bg-white text-stone-900 p-6 rounded-3xl relative"><span class="absolute -top-3 right-4 bg-yellow-300 text-stone-900 text-xs font-bold px-3 py-1 rounded-full">PALING LARIS</span><h3 class="font-bold">PAKET KELUARGA</h3><p class="text-3xl font-black mt-2">Rp 349rb <span class="text-sm font-normal text-stone-400 line-through">Rp 550rb</span></p><p class="text-stone-500 text-sm mt-3">• 1 Gamis Ibu + 1 Koko Ayah<br>• 1 Gamis Anak<br>• 2 Hijab Anak<br>• Gratis Ongkir Jawa</p><button class="w-full bg-emerald-700 text-white py-3 rounded-full font-bold mt-5">Ambil Paket Ini →</button></div>
+    <div class="bg-white/10 p-6 rounded-3xl"><h3 class="font-bold">PAKET RESELLER</h3><p class="text-3xl font-black mt-2">Rp 899rb</p><p class="text-emerald-100 text-sm mt-3">• 10 Pcs Campur (Bebas Pilih)<br>• Harga Modal / Grosir<br>• Foto Produk Gratis<br>• Grup Bimbingan Jualan</p><button class="w-full bg-white text-emerald-900 py-3 rounded-full font-bold mt-5">Join Reseller</button></div>
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section id="testimoni" class="max-w-7xl mx-auto px-5 py-8">
+  <h2 class="text-3xl font-extrabold text-center">Kata Mereka yang Udah Belanja</h2>
+  <div class="grid md:grid-cols-3 gap-5 mt-8">
+    <div class="bg-white p-6 rounded-3xl border"><p>⭐⭐⭐⭐⭐</p><p class="text-sm mt-2">"Gamisnya adem banget, bahannya tebal tapi nggak panas. Udah 3x cuci masih bagus, warnanya nggak luntur!"</p><p class="font-bold text-sm mt-4">— Ummu Aisyah, Depok</p></div>
+    <div class="bg-white p-6 rounded-3xl border"><p>⭐⭐⭐⭐⭐</p><p class="text-sm mt-2">"Beli paket keluarga buat lebaran, satu keluarga kompak semua. Adminnya sabar banget bantu pilih size."</p><p class="font-bold text-sm mt-4">— Keluarga Budi, Surabaya</p></div>
+    <div class="bg-white p-6 rounded-3xl border"><p>⭐⭐⭐⭐⭐</p><p class="text-sm mt-2">"Awalnya coba 1 hijab, sekarang jadi reseller. Laris banget di tempatku, untungnya lumayan buat jajan anak."</p><p class="font-bold text-sm mt-4">— Teh Sari, Bandung - Reseller</p></div>
+  </div>
+</section>
+
+<!-- ORDER -->
+<section id="order" class="max-w-7xl mx-auto px-5 py-10 pb-16">
+  <div class="bg-gradient-to-r from-emerald-700 to-teal-600 rounded-[2rem] p-6 md:p-10 text-center text-white">
+    <h2 class="text-3xl md:text-4xl font-extrabold">Mau Order? Isi Form Ini Ya!</h2>
+    <p class="text-emerald-100 mt-2">Admin Syauqi Store akan chat kamu di WA untuk konfirmasi warna, size & ongkir. Bisa COD!</p>
+    <form class="bg-white rounded-[1.5rem] p-4 mt-8 max-w-lg mx-auto flex flex-col gap-3 text-left shadow-xl">
+      <input placeholder="Nama Kamu" class="border rounded-xl px-4 py-3 text-stone-900 w-full outline-none focus:border-emerald-600">
+      <input placeholder="Nomor WA (cth: 0812xxxx)" class="border rounded-xl px-4 py-3 text-stone-900 w-full outline-none focus:border-emerald-600">
+      <select class="border rounded-xl px-4 py-3 text-stone-900 w-full outline-none"><option>Mau Beli Apa?</option><option>Gamis Syar'i - Rp 135.000</option><option>Koko Kurta - Rp 95.000</option><option>Hijab Pashmina - Rp 35.000</option><option>Mukena Travel - Rp 115.000</option><option>Paket Keluarga - Rp 349.000</option><option>Paket Reseller - Rp 899.000</option></select>
+      <input placeholder="Ukuran & Warna yang dimau (cth: L, Sage)" class="border rounded-xl px-4 py-3 text-stone-900 w-full outline-none focus:border-emerald-600">
+      <button class="bg-emerald-700 text-white py-3.5 rounded-xl font-bold">Order Sekarang di Syauqi Store →</button>
+      <p class="text-center text-xs text-stone-400">Bisa COD • Bisa Retur 7 Hari • Admin Fast Respon</p>
+    </form>
+  </div>
+  <p class="text-center text-stone-400 text-sm mt-8">© 2026 Syauqi Store • Aneka Baju Muslim • Depok - Indonesia</p>
+</section>
+
+</body>
+</html>
